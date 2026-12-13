@@ -22,7 +22,7 @@ const PAGES: Record<string, LivingLabPageData> = {
   "when-feedback-feels-like-threat": {
     title: "When Feedback Feels Like a Threat | Living Lab | Nola Simon",
     description:
-      "What Sarah Noll Wilson and I mapped before anyone filed a lawsuit: the assumption underneath workplace retaliation, and how AI encoded it at scale.",
+      "What Sarah Noll Wilson and I mapped in 2023: the assumption underneath workplace retaliation, and how AI encoded it at scale.",
     keywords: [
       "workplace retaliation",
       "assumption-ground audit",
@@ -43,8 +43,8 @@ const PAGES: Record<string, LivingLabPageData> = {
             I invited Sarah Noll Wilson onto the podcast because she talks about
             the stuff most leadership conversations avoid. She&rsquo;s an
             executive coach, a keynote speaker, and the author of{" "}
-            <em>Don&rsquo;t Feed the Elephants</em> &mdash; a book about what
-            organizations collectively agree not to see. She came on to talk
+            <em>Don&rsquo;t Feed the Elephants</em>, which she calls her love
+            letter to her fellow avoiders of conflict. She came on to talk
             about retaliation in the workplace. What we ended up mapping,
             without calling it that at the time, was the assumption underneath
             retaliation: that challenge equals attack.
@@ -56,12 +56,11 @@ const PAGES: Record<string, LivingLabPageData> = {
         body: (
           <>
             <p>
-              Sarah opened with something that stopped me: most retaliation
-              isn&rsquo;t calculated. It&rsquo;s automatic. Someone&rsquo;s ego
-              gets pushed. They feel a loss of control. And the response &mdash;
-              the withdrawal, the exclusion, the policy suddenly enforced with
-              unusual precision &mdash; isn&rsquo;t a plan. It&rsquo;s
-              protection.
+              Sarah said something that stopped me: most retaliation comes from
+              an automatic reaction, not a calculation. Someone&rsquo;s ego gets
+              pushed. They feel a loss of control. And the response &mdash; the
+              withdrawal, the exclusion, the policy suddenly enforced with
+              unusual precision &mdash; is protection, not a plan.
             </p>
             <p>
               That reframe matters. We spend a lot of time asking whether
@@ -90,18 +89,20 @@ const PAGES: Record<string, LivingLabPageData> = {
             </p>
             <blockquote>
               <p>
-                <strong>Nola:</strong> &ldquo;Sometimes they&rsquo;re
-                gaslighting themselves and gaslighting other people instead of
-                being courageous enough to go, &lsquo;Yeah, I was really upset
-                when they disagreed with me publicly in front of my boss, and so
-                I did do this.&rsquo;&rdquo;
+                <strong>Nola:</strong> &ldquo;And then they play dumb and say,
+                &lsquo;That&rsquo;s not what happened,&rsquo; or,
+                &lsquo;That&rsquo;s not what it was intended.&rsquo;
+                &lsquo;I think you&rsquo;re reading into it.&rsquo; And then it
+                becomes this corporate gaslighting.&rdquo;
               </p>
               <p>
-                <strong>Sarah:</strong> &ldquo;Yeah, exactly &mdash; and then
-                they play dumb and say, &lsquo;That&rsquo;s not what
-                happened,&rsquo; or &lsquo;That&rsquo;s not what it was
-                intended.&rsquo; I think you&rsquo;re reading into it. And then
-                it becomes this corporate gaslighting.&rdquo;
+                <strong>Sarah:</strong> &ldquo;I&rsquo;m so glad that you used
+                that term. That&rsquo;s exactly what happens, and sometimes
+                they&rsquo;re gaslighting themselves and gaslighting other people
+                instead of being courageous enough to go, &lsquo;Huh, you know
+                what? Yeah, I was really upset when they disagreed with me
+                publicly in front of my boss, and that frustrated me, and so I
+                did do this.&rsquo;&rdquo;
               </p>
             </blockquote>
           </>
@@ -133,15 +134,15 @@ const PAGES: Record<string, LivingLabPageData> = {
               assumed. And because they&rsquo;re assumed, they compound. The
               policy gets applied unevenly. The promotion doesn&rsquo;t come
               through. The meeting invite stops arriving. Each of these feels
-              like a separate decision. It isn&rsquo;t. It&rsquo;s one
-              assumption playing out across multiple surfaces.
+              like a separate decision, but it&rsquo;s one assumption playing
+              out across multiple surfaces.
             </p>
             <p>
-              Sarah put it cleanly: the organizations where retaliation is most
-              common are the ones where leaders have never been asked to
-              investigate their own reactions. Not punished for them &mdash;
-              investigated. The question isn&rsquo;t <em>did you retaliate?</em>{" "}
-              It&rsquo;s{" "}
+              Sarah said this with love to everyone who leads people:
+              &ldquo;It isn&rsquo;t enough to assume you wouldn&rsquo;t do this.
+              You have to investigate and go, &lsquo;When have I? When have
+              I?&rsquo; Or, &lsquo;When might I?&rsquo;&rdquo; The question
+              I&rsquo;d add is:{" "}
               <em>
                 what were you protecting, and did you know you were protecting
                 it?
@@ -168,8 +169,8 @@ const PAGES: Record<string, LivingLabPageData> = {
               </em>{" "}
               The assumption that challenge equals threat runs in both
               directions. The person being retaliated against starts to assume
-              the retaliation is evidence of their own failure. That&rsquo;s not
-              a coincidence. It&rsquo;s how unexamined power works.
+              the retaliation is evidence of their own failure. That&rsquo;s how
+              unexamined power works.
             </p>
             <p>
               The second is something I said in the conversation that I&rsquo;ve
@@ -186,20 +187,19 @@ const PAGES: Record<string, LivingLabPageData> = {
             </p>
             <blockquote>
               <p>
-                <strong>Sarah:</strong> &ldquo;The people who are best at
-                retaliation &mdash; is using policy. Policy as a battleground
-                basically&hellip; there was a policy that if you&rsquo;re at a
-                certain dollar value, the manager actually had veto power about
+                <strong>Nola:</strong> &ldquo;The people who are best at
+                retaliation are using policy. Policy as a battleground,
+                basically&hellip; The manager actually had veto power about
                 whether you actually get that reward or recognition. So
-                that&rsquo;s where policy and a sequence of policies can
+                that&rsquo;s where policy, and a sequence of policies, can
                 actually be used in a method that&rsquo;s retaliatory.&rdquo;
               </p>
             </blockquote>
             <p>
-              Sarah and I had this conversation before any of the litigation
-              that&rsquo;s now making this visible.{" "}
-              <em>Mobley v. Workday</em> &mdash; filed{" "}
-              <strong>February 2023</strong>, certified as a collective action{" "}
+              Our conversation came out in <strong>April 2023</strong>, two
+              months after <em>Mobley v. Workday</em> was filed in{" "}
+              <strong>February 2023</strong> and long before the case made any of
+              this visible. The case &mdash; certified as a collective action{" "}
               <strong>May 2025</strong>, opt-in window closed{" "}
               <strong>March 2026</strong> &mdash; is the AI-amplified version of
               exactly what we were describing. Derek Mobley applied to more than

@@ -33,7 +33,7 @@ const ENTRIES = [
     slug: "when-feedback-feels-like-threat",
     title: "When Feedback Feels Like a Threat",
     description:
-      "What Sarah Noll Wilson and I mapped before anyone filed a lawsuit: the assumption underneath workplace retaliation, and how AI encoded it at scale.",
+      "What Sarah Noll Wilson and I mapped in 2023: the assumption underneath workplace retaliation, and how AI encoded it at scale.",
   },
   {
     slug: "when-the-experts-turn-the-lens-on-you",
