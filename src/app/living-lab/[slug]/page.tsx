@@ -43,7 +43,7 @@ const PAGES: Record<string, LivingLabPageData> = {
             I invited Sarah Noll Wilson onto the podcast because she talks about
             the stuff most leadership conversations avoid. She&rsquo;s an
             executive coach, a keynote speaker, and the author of{" "}
-            <em>Don&rsquo;t Feed the Elephants</em>, which she calls her love
+            <em>Don&rsquo;t Feed the Elephants!</em>, which she calls her love
             letter to her fellow avoiders of conflict. She came on to talk
             about retaliation in the workplace. What we ended up mapping,
             without calling it that at the time, was the assumption underneath
