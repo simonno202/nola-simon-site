@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Run the Assumption-Ground Audit — Nola Simon | Everyday Futurism",
+  title: { absolute: "Run the Assumption-Ground Audit — Nola Simon | Everyday Futurism" },
   description:
     "A guided conversation that surfaces the hidden assumption doing the most load-bearing work underneath your next commitment — and names it as Fixed, Protected, or Unexamined.",
   alternates: {

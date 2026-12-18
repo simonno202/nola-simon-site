@@ -9,7 +9,7 @@ const DESCRIPTION =
   "Nola Simon Leadership: everyday futurism practices and tools for leaders who want to make sense of change. The Made in Canada listening guide, the Witnessed Trust Quiz, the Signal Tracker and the Anchor Inventory.";
 
 export const metadata: Metadata = {
-  title: "Nola Simon Leadership: Everyday Futurism Practices",
+  title: { absolute: "Nola Simon Leadership: Everyday Futurism Practices" },
   description: DESCRIPTION,
   keywords: [
     "Nola Simon Leadership",

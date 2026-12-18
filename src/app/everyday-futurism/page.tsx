@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Everyday Futurism — The Practice of Naming What You're Already Observing | Nola Simon",
+  title: { absolute: "Everyday Futurism — The Practice of Naming What You're Already Observing | Nola Simon" },
   description:
     "Everyday Futurism is the practice of naming what you're already observing before the ground you're standing on has a name. The methodology, the primitive, and the three-part architecture — developed by Nola Simon.",
   keywords: [

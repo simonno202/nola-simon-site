@@ -782,7 +782,7 @@ export async function generateMetadata({
 
   const page = PAGES[slug];
   return {
-    title: page.title,
+    title: { absolute: page.title },
     description: page.description,
     keywords: page.keywords,
     alternates: { canonical: page.canonical },
@@ -791,11 +791,13 @@ export async function generateMetadata({
       url: page.canonical,
       title: page.displayTitle,
       description: page.description,
+      images: [{ url: "/og-living-lab.jpg", width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
       title: page.displayTitle,
       description: page.description,
+      images: ["/og-living-lab.jpg"],
     },
   };
 }

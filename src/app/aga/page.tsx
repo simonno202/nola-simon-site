@@ -3,7 +3,7 @@ import Link from "next/link";
 import CollapsibleVisualizer from "../tools/CollapsibleVisualizer";
 
 export const metadata: Metadata = {
-  title: "Assumption-Ground Audit — Nola Simon | Everyday Futurism",
+  title: { absolute: "Assumption-Ground Audit — Nola Simon | Everyday Futurism" },
   description:
     "The Assumption-Ground Audit is a structured investigation of what your organization is taking for granted — before the convergences make it expensive. Senior-level advisory by Nola Simon.",
   keywords: [

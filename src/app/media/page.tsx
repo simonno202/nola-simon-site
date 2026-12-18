@@ -9,7 +9,7 @@ import { MEDIA_FEATURES, SPEAKING_HIGHLIGHTS } from "@/data/media-links";
 import { CopyButton } from "@/components/ui/CopyButton";
 
 export const metadata: Metadata = {
-  title: "Media & Speaking — Nola Simon | Everyday Futurism",
+  title: { absolute: "Media & Speaking — Nola Simon | Everyday Futurism" },
   description:
     "Nola Simon brings sharp, practical insight to the biggest questions shaping work today. Media features, speaking highlights, and booking information.",
   alternates: {

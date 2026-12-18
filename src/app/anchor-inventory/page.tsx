@@ -3,7 +3,7 @@ import AnchorInventory from "@/components/AnchorInventory";
 import NewsletterSection from "./NewsletterSection";
 
 export const metadata: Metadata = {
-  title: "The Anchor Inventory — Nola Simon",
+  title: { absolute: "The Anchor Inventory — Nola Simon" },
   description:
     "Drift happens before you name it. A ten-question inventory to find what's load-bearing — what to hold onto — before you decide what moves.",
   alternates: {

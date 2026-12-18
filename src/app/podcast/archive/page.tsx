@@ -7,7 +7,7 @@ import "../podcast.css";
 const SITE = "https://nolasimon.com";
 
 export const metadata: Metadata = {
-  title: "Transcript Archive — Hope + Possibilities | Nola Simon",
+  title: { absolute: "Transcript Archive — Hope + Possibilities | Nola Simon" },
   description:
     "Full transcripts, summaries, and key questions answered across episodes of Hope + Possibilities with Nola Simon — futurism, the future of work, and the Assumption-Ground Audit.",
   alternates: { canonical: `${SITE}/podcast/archive` },

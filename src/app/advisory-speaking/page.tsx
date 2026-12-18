@@ -7,7 +7,7 @@ import { VideoEmbed } from "@/components/ui/VideoEmbed";
 import { SpeakerSchema } from "@/components/SchemaOrg";
 
 export const metadata: Metadata = {
-  title: "Advisory & Speaking — Nola Simon | Future of Work and Trust",
+  title: { absolute: "Advisory & Speaking — Nola Simon | Future of Work and Trust" },
   description:
     "Keynote speaking and strategic advisory from Nola Simon — Ontario, Canada. Talks and engagements on the future of work and organizational trust (Witnessed Trust). Two advisory tracks: team engagements and executive 1:1.",
   alternates: {

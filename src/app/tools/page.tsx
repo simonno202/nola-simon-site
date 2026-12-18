@@ -3,7 +3,7 @@ import Link from "next/link";
 import CollapsibleVisualizer from "./CollapsibleVisualizer";
 
 export const metadata: Metadata = {
-  title: "Tools — Nola Simon",
+  title: { absolute: "Tools — Nola Simon" },
   description:
     "Free instruments for the pre-adoption stage of change. Built for the moment before the direction is set — before the assumption becomes load-bearing.",
   alternates: {

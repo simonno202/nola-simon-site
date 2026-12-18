@@ -4,7 +4,7 @@ import { SectionWrapper } from "@/components/ui/SectionWrapper";
 import { Button } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
-  title: "Contact — Nola Simon | Everyday Futurism",
+  title: { absolute: "Contact — Nola Simon | Everyday Futurism" },
   description:
     "Get in touch with Nola Simon for speaking engagements, advisory work, media inquiries, or podcast guest suggestions.",
   alternates: {

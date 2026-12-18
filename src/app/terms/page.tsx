@@ -3,7 +3,7 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 
 export const metadata: Metadata = {
-  title: "Terms of Use — Nola Simon | Everyday Futurism",
+  title: { absolute: "Terms of Use — Nola Simon | Everyday Futurism" },
   description: "Terms of use for nolasimon.com.",
   alternates: {
     canonical: "https://nolasimon.com/terms",

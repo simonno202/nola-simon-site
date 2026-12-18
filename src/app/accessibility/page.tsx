@@ -3,7 +3,7 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 
 export const metadata: Metadata = {
-  title: "Accessibility — Nola Simon | Everyday Futurism",
+  title: { absolute: "Accessibility — Nola Simon | Everyday Futurism" },
   description:
     "Accessibility commitment and statement for nolasimon.com.",
   alternates: {

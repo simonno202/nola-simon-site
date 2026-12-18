@@ -4,8 +4,7 @@ import { SectionWrapper } from "@/components/ui/SectionWrapper";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 
 export const metadata: Metadata = {
-  title:
-    "Why You. Why Now. Why At All. — Nola Simon | Assumption-Ground Audit",
+  title: { absolute: "Why You. Why Now. Why At All. — Nola Simon | Assumption-Ground Audit" },
   description:
     "The questions every serious buyer is actually asking — about the Assumption-Ground Audit, structural independence, and what it costs to leave assumptions unexamined.",
   keywords: [

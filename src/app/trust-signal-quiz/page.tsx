@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import QuizClient from "./QuizClient";
 
 export const metadata: Metadata = {
-  title: "The Trust Signal Quiz — Can You Actually Read a Trust Signal? | Nola Simon",
+  title: { absolute: "The Trust Signal Quiz — Can You Actually Read a Trust Signal? | Nola Simon" },
   description:
     "18 questions, about six minutes. A mirror for what you actually trust — and what you've been trained to call trustworthy without checking. From Nola Simon's Everyday Futurism.",
   alternates: {

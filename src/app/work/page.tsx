@@ -4,7 +4,7 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Card } from "@/components/ui/Card";
 
 export const metadata: Metadata = {
-  title: "The Work — Nola Simon | Everyday Futurism",
+  title: { absolute: "The Work — Nola Simon | Everyday Futurism" },
   description:
     "Explore Nola Simon's work across formats: the Hope + Possibilities podcast, media appearances and speaking, essays on Everyday Futurism, and advisory services.",
   alternates: {

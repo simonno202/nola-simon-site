@@ -261,17 +261,19 @@ function ModeSelector({ onSelect }: { onSelect: (mode: string) => void }) {
         >
           Everyday Futurism
         </div>
-        <div
+        <h1
           style={{
             fontFamily: "var(--font-dm-serif), serif",
             fontSize: 28,
+            fontWeight: 400,
             color: BRAND.textPrimary,
             lineHeight: 1.2,
+            marginTop: 0,
             marginBottom: 12,
           }}
         >
           Assumption-Ground Audit
-        </div>
+        </h1>
         <div
           style={{
             fontFamily: "var(--font-dm-sans), sans-serif",
@@ -499,6 +501,7 @@ export default function AGAAuditPage() {
           flexDirection: "column",
         }}
       >
+        <h1 className="sr-only">Run the Assumption-Ground Audit</h1>
         {/* Header */}
         <div
           style={{
